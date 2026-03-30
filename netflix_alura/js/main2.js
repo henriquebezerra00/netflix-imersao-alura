@@ -1,0 +1,1 @@
+alert("Bem-vindo ao Netflix Alura! Explore nosso catálogo e aproveite a experiência de streaming personalizada. Clique em um perfil para começar a assistir seus filmes e séries favoritos. Divirta-se navegando pelo mundo do entretenimento conosco!");
